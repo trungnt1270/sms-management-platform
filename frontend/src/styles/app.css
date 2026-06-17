@@ -1,0 +1,29 @@
+.font-weight-semibold {
+  font-weight: 600;
+}
+
+.main-sidebar .nav-icon {
+  margin-right: 0.4rem;
+  vertical-align: text-bottom;
+}
+
+.content-wrapper {
+  min-height: 100vh;
+}
+
+.dashboard-panel {
+  min-height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6c757d;
+}
+
+.customer-search {
+  max-width: 320px;
+}
+
+.report-title {
+  font-size: 1rem;
+  margin: 0;
+}
